@@ -1,102 +1,108 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Users</title>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Users</title>
 
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet">
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet">
 
-</head>
-<body>
+        <link rel="stylesheet" href="../css/variables.css"/>
+        <link rel="stylesheet" href="../css/base.css"/>
+        <link rel="stylesheet" href="../css/layout.css"/>
+        <link rel="stylesheet" href="../css/components.css"/>
+
+
+    </head>
+    <body>
     
 
 
-    <div class="container">
-        <div class="row">
-            <div class="col-md-12">
-                <div class="card">
-                    <div class="card-body">
-                        <table class="table">
-                            <thead>
-                                <tr>
-                                    <th>ID</th>
-                                    <th>NOMBRE</th>
-                                    <th>CORREO</th>
-                                    <th>DIRECCION</th>
-                                    <th>ACCIONES</th>
-                                </tr>
-                            </thead>
-                            <tbody id="tbody">
-                            </tbody>
-                        </table>
+        <div class="container">
+            <div class="row">
+                <div class="col-md-12">
+                    <div class="card">
+                        <div class="card-body">
+                            <table class="table">
+                                <thead>
+                                    <tr>
+                                        <th>ID</th>
+                                        <th>NOMBRE</th>
+                                        <th>CORREO</th>
+                                        <th>DIRECCION</th>
+                                        <th>ACCIONES</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="tbody">
+                                </tbody>
+                            </table>
+                        </div>
                     </div>
                 </div>
             </div>
         </div>
-    </div>
 
-    <!-- Modal Detalles -->
-<div class="modal fade" id="detailsModal" tabindex="-1" aria-hidden="true">
-    <div class="modal-dialog">
-        <div class="modal-content">
-            <div class="modal-header">
-                <h5 class="modal-title">Detalles del usuario</h5>
-                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
-            </div>
-            <div class="modal-body">
-                <dl class="row mb-0">
-                    <dt class="col-sm-4">ID</dt><dd class="col-sm-8" data-field="id"></dd>
-                    <dt class="col-sm-4">Nombre</dt><dd class="col-sm-8" data-field="name"></dd>
-                    <dt class="col-sm-4">Usuario</dt><dd class="col-sm-8" data-field="username"></dd>
-                    <dt class="col-sm-4">Correo</dt><dd class="col-sm-8" data-field="email"></dd>
-                    <dt class="col-sm-4">Teléfono</dt><dd class="col-sm-8" data-field="phone"></dd>
-                    <dt class="col-sm-4">Sitio web</dt><dd class="col-sm-8" data-field="website"></dd>
-                    <dt class="col-sm-4">Dirección</dt><dd class="col-sm-8" data-field="address"></dd>
-                    <dt class="col-sm-4">Empresa</dt><dd class="col-sm-8" data-field="company"></dd>
-                </dl>
-            </div>
-            <div class="modal-footer">
-                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
-            </div>
-        </div>
-    </div>
-</div>
-
-<!-- Modal Editar -->
-<div class="modal fade" id="editModal" tabindex="-1" aria-hidden="true">
-    <div class="modal-dialog">
-        <div class="modal-content">
-            <form id="editForm">
-                <div class="modal-header">
-                    <h5 class="modal-title">Editar usuario</h5>
-                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
-                </div>
-                <div class="modal-body">
-                    <input type="hidden" name="id">
-                    <div class="mb-2"><label class="form-label">Nombre</label><input class="form-control" name="name" required></div>
-                    <div class="mb-2"><label class="form-label">Usuario</label><input class="form-control" name="username" required></div>
-                    <div class="mb-2"><label class="form-label">Correo</label><input class="form-control" type="email" name="email" required></div>
-                    <div class="mb-2"><label class="form-label">Teléfono</label><input class="form-control" name="phone"></div>
-                    <div class="mb-2"><label class="form-label">Sitio web</label><input class="form-control" name="website"></div>
-                    <div class="row">
-                        <div class="col-md-6 mb-2"><label class="form-label">Calle</label><input class="form-control" name="street"></div>
-                        <div class="col-md-6 mb-2"><label class="form-label">Apto</label><input class="form-control" name="suite"></div>
-                        <div class="col-md-6 mb-2"><label class="form-label">Ciudad</label><input class="form-control" name="city"></div>
-                        <div class="col-md-6 mb-2"><label class="form-label">Código postal</label><input class="form-control" name="zipcode"></div>
+        <!-- Modal Detalles -->
+        <div class="modal fade" id="detailsModal" tabindex="-1" aria-hidden="true">
+            <div class="modal-dialog">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h5 class="modal-title">Detalles del usuario</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+                    </div>
+                    <div class="modal-body">
+                        <dl class="row mb-0">
+                            <dt class="col-sm-4">ID</dt><dd class="col-sm-8" data-field="id"></dd>
+                            <dt class="col-sm-4">Nombre</dt><dd class="col-sm-8" data-field="name"></dd>
+                            <dt class="col-sm-4">Usuario</dt><dd class="col-sm-8" data-field="username"></dd>
+                            <dt class="col-sm-4">Correo</dt><dd class="col-sm-8" data-field="email"></dd>
+                            <dt class="col-sm-4">Teléfono</dt><dd class="col-sm-8" data-field="phone"></dd>
+                            <dt class="col-sm-4">Sitio web</dt><dd class="col-sm-8" data-field="website"></dd>
+                            <dt class="col-sm-4">Dirección</dt><dd class="col-sm-8" data-field="address"></dd>
+                            <dt class="col-sm-4">Empresa</dt><dd class="col-sm-8" data-field="company"></dd>
+                        </dl>
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
                     </div>
                 </div>
-                <div class="modal-footer">
-                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancelar</button>
-                    <button type="submit" class="btn btn-warning">Guardar cambios</button>
-                </div>
-            </form>
+            </div>
         </div>
-    </div>
-</div>
 
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
-<script type="module" src="../js/pages/user.page.js"></script>
-</body>
+        <!-- Modal Editar -->
+        <div class="modal fade" id="editModal" tabindex="-1" aria-hidden="true">
+            <div class="modal-dialog">
+                <div class="modal-content">
+                    <form id="editForm">
+                        <div class="modal-header">
+                            <h5 class="modal-title">Editar usuario</h5>
+                            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+                        </div>
+                        <div class="modal-body">
+                            <input type="hidden" name="id">
+                            <div class="mb-2"><label class="form-label">Nombre</label><input class="form-control" name="name" required></div>
+                            <div class="mb-2"><label class="form-label">Usuario</label><input class="form-control" name="username" required></div>
+                            <div class="mb-2"><label class="form-label">Correo</label><input class="form-control" type="email" name="email" required></div>
+                            <div class="mb-2"><label class="form-label">Teléfono</label><input class="form-control" name="phone"></div>
+                            <div class="mb-2"><label class="form-label">Sitio web</label><input class="form-control" name="website"></div>
+                            <div class="row">
+                                <div class="col-md-6 mb-2"><label class="form-label">Calle</label><input class="form-control" name="street"></div>
+                                <div class="col-md-6 mb-2"><label class="form-label">Apto</label><input class="form-control" name="suite"></div>
+                                <div class="col-md-6 mb-2"><label class="form-label">Ciudad</label><input class="form-control" name="city"></div>
+                                <div class="col-md-6 mb-2"><label class="form-label">Código postal</label><input class="form-control" name="zipcode"></div>
+                            </div>
+                        </div>
+                        <div class="modal-footer">
+                            <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancelar</button>
+                            <button type="submit" class="btn btn-warning">Guardar cambios</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+        <script type="module" src="../js/pages/user.page.js"></script>
+    </body>
 </html>
 
