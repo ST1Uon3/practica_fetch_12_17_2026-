@@ -1,0 +1,49 @@
+:root {
+    /* Paleta de alto contraste (Fondo oscuro + superficies claras/nítidas o acentos vibrantes) */
+    --bg-canvas: #0b0f17;
+    --bg-elevated: #121826;
+    --bg-surface: #182235;
+    --bg-card: #ffffff;
+    --bg-card-muted: #f1f5f9;
+
+    /* Textos */
+    --text-on-dark: #f8fafc;
+    --text-on-dark-muted: #94a3b8;
+    --text-primary: #0f172a;
+    --text-secondary: #475569;
+
+    /* Acentos contrastantes */
+    --accent-primary: #38bdf8; /* Cian eléctrico (navegación / foco) */
+    --accent-primary-ink: #04131c;
+    --accent-secondary: #f97316; /* Naranja quemado (acciones / resaltados) */
+    --accent-secondary-ink: #ffffff;
+
+    /* Estados semánticos (útil para todos / HTTP / validación) */
+    --status-success-bg: #dcfce7;
+    --status-success-fg: #14532d;
+    --status-warning-bg: #fef3c7;
+    --status-warning-fg: #78350f;
+    --status-danger-bg: #fee2e2;
+    --status-danger-fg: #7f1d1d;
+    --status-info-bg: #e0f2fe;
+    --status-info-fg: #0c4a6e;
+
+    /* Bordes y elevación */
+    --border-dark: rgba(148, 163, 184, 0.22);
+    --border-light: #cbd5e1;
+    --radius-sm: 6px;
+    --radius-md: 12px;
+    --radius-lg: 18px;
+    --radius-pill: 999px;
+
+    --shadow-card: 0 10px 25px -12px rgba(2, 6, 23, 0.45);
+    --shadow-focus: 0 0 0 3px rgba(56, 189, 248, 0.45);
+
+    /* Tipografía y ritmo */
+    --font-sans:
+        system-ui, -apple-system, "Segoe UI", Roboto, Ubuntu, sans-serif;
+    --font-mono:
+        ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    --container-max: 1200px;
+    --transition-fast: 160ms ease;
+}
