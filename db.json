@@ -1,0 +1,230 @@
+{
+    "users": [
+        {
+            "id": "1",
+            "name": "Laura Gómez",
+            "username": "laurag",
+            "email": "laurag@example.com",
+            "address": {
+                "street": "Calle 10",
+                "suite": "Apt. 101",
+                "city": "Medellín",
+                "zipcode": "050021",
+                "geo": {
+                    "lat": "6.2442",
+                    "lng": "-75.5812"
+                }
+            },
+            "phone": "+1-202-555-0101",
+            "website": "laurag.example.com",
+            "company": {
+                "name": "Nova Studio",
+                "catchPhrase": "Diseño de experiencias digitales",
+                "bs": "soluciones creativas"
+            }
+        },
+        {
+            "id": "2",
+            "name": "Mateo Ruiz",
+            "username": "mateor",
+            "email": "mateor@example.com",
+            "address": {
+                "street": "Carrera 15",
+                "suite": "Apt. 102",
+                "city": "Bogotá",
+                "zipcode": "110221",
+                "geo": {
+                    "lat": "4.7110",
+                    "lng": "-74.0721"
+                }
+            },
+            "phone": "+1-202-555-0102",
+            "website": "mateor.example.com",
+            "company": {
+                "name": "Nube Labs",
+                "catchPhrase": "Tecnología para equipos",
+                "bs": "servicios digitales"
+            }
+        },
+        {
+            "id": "3",
+            "name": "Valentina Torres",
+            "username": "valentinat",
+            "email": "valentinat@example.com",
+            "address": {
+                "street": "Avenida 6",
+                "suite": "Apt. 103",
+                "city": "Cali",
+                "zipcode": "760001",
+                "geo": {
+                    "lat": "3.4516",
+                    "lng": "-76.5320"
+                }
+            },
+            "phone": "+1-202-555-0103",
+            "website": "valentinat.example.com",
+            "company": {
+                "name": "Verde Tech",
+                "catchPhrase": "Innovación sostenible",
+                "bs": "proyectos tecnológicos"
+            }
+        },
+        {
+            "id": "4",
+            "name": "Daniel Castro",
+            "username": "danielc",
+            "email": "danielc@example.com",
+            "address": {
+                "street": "Calle 72",
+                "suite": "Apt. 104",
+                "city": "Barranquilla",
+                "zipcode": "080020",
+                "geo": {
+                    "lat": "10.9685",
+                    "lng": "-74.7813"
+                }
+            },
+            "phone": "+1-202-555-0104",
+            "website": "danielc.example.com",
+            "company": {
+                "name": "Horizonte Digital",
+                "catchPhrase": "Conectamos ideas",
+                "bs": "desarrollo de software"
+            }
+        }
+    ],
+    "posts": [
+        {
+            "userId": "1",
+            "id": "1",
+            "title": "Introducción a JavaScript",
+            "body": "JavaScript permite crear experiencias interactivas en la web."
+        },
+        {
+            "userId": "2",
+            "id": "2",
+            "title": "Consumo de una API REST",
+            "body": "Fetch permite consultar recursos utilizando diferentes métodos HTTP."
+        },
+        {
+            "userId": "3",
+            "id": "3",
+            "title": "Organización de un proyecto web",
+            "body": "Separar servicios, controladores y vistas facilita el mantenimiento."
+        },
+        {
+            "userId": "4",
+            "id": "4",
+            "title": "Bases de datos y persistencia",
+            "body": "Almacenar los datos permite recuperarlos después de cerrar una aplicación."
+        }
+    ],
+    "comments": [
+        {
+            "postId": "1",
+            "id": "1",
+            "name": "Excelente explicación",
+            "email": "reader1@example.com",
+            "body": "El ejemplo ayuda a comprender los fundamentos."
+        },
+        {
+            "postId": "2",
+            "id": "2",
+            "name": "Consulta sobre Fetch",
+            "email": "reader2@example.com",
+            "body": "¿Cómo puedo gestionar los errores HTTP?"
+        },
+        {
+            "postId": "3",
+            "id": "3",
+            "name": "Buena estructura",
+            "email": "reader3@example.com",
+            "body": "Separar responsabilidades facilita entender el código."
+        },
+        {
+            "postId": "4",
+            "id": "4",
+            "name": "Ejemplo práctico",
+            "email": "reader4@example.com",
+            "body": "Me gustaría realizar más ejercicios de persistencia."
+        }
+    ],
+    "albums": [
+        {
+            "userId": "1",
+            "id": "1",
+            "title": "Paisajes de Medellín"
+        },
+        {
+            "userId": "2",
+            "id": "2",
+            "title": "Arquitectura urbana"
+        },
+        {
+            "userId": "3",
+            "id": "3",
+            "title": "Naturaleza colombiana"
+        },
+        {
+            "userId": "4",
+            "id": "4",
+            "title": "Viajes y cultura"
+        }
+    ],
+    "photos": [
+        {
+            "albumId": "1",
+            "id": "1",
+            "title": "Vista de la ciudad",
+            "url": "https://placehold.co/600x600/2563eb/ffffff?text=Photo+1",
+            "thumbnailUrl": "https://placehold.co/150x150/2563eb/ffffff?text=Photo+1"
+        },
+        {
+            "albumId": "2",
+            "id": "2",
+            "title": "Edificio moderno",
+            "url": "https://placehold.co/600x600/0f766e/ffffff?text=Photo+2",
+            "thumbnailUrl": "https://placehold.co/150x150/0f766e/ffffff?text=Photo+2"
+        },
+        {
+            "albumId": "3",
+            "id": "3",
+            "title": "Paisaje natural",
+            "url": "https://placehold.co/600x600/15803d/ffffff?text=Photo+3",
+            "thumbnailUrl": "https://placehold.co/150x150/15803d/ffffff?text=Photo+3"
+        },
+        {
+            "albumId": "4",
+            "id": "4",
+            "title": "Recorrido cultural",
+            "url": "https://placehold.co/600x600/9333ea/ffffff?text=Photo+4",
+            "thumbnailUrl": "https://placehold.co/150x150/9333ea/ffffff?text=Photo+4"
+        }
+    ],
+    "todos": [
+        {
+            "userId": "1",
+            "id": "1",
+            "title": "Crear el proyecto JavaScript",
+            "completed": true
+        },
+        {
+            "userId": "2",
+            "id": "2",
+            "title": "Configurar JSON Server",
+            "completed": true
+        },
+        {
+            "userId": "3",
+            "id": "3",
+            "title": "Implementar el CRUD de usuarios",
+            "completed": false
+        },
+        {
+            "userId": "4",
+            "id": "4",
+            "title": "Verificar las operaciones HTTP",
+            "completed": false
+        }
+    ]
+}
