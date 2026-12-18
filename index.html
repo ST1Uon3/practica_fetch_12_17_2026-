@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8"/>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+        <title>Práctica Fetch — Panel Principal</title>
+        <link rel="stylesheet" href="./css/variables.css"/>
+        <link rel="stylesheet" href="./css/base.css"/>
+        <link rel="stylesheet" href="./css/layout.css"/>
+        <link rel="stylesheet" href="./css/components.css"/>
+    </head>
+    <body>
+        <header class="app-header">
+            <div class="app-header__inner">
+                <a class="brand" href="./index.html" aria-label="Inicio">
+                    <span class="brand__dot" aria-hidden="true"></span>
+                    <span>Práctica Fetch</span>
+                </a>
+
+                <nav aria-label="Navegación principal">
+                    <ul class="nav-list">
+                        <li><a class="nav-link" href="./index.html" aria-current="page">Inicio</a></li>
+                        <li><a class="nav-link" href="./pages/users.html">Usuarios</a></li>
+                        <li><a class="nav-link" href="./pages/posts.html">Posts</a></li>
+                        <li><a class="nav-link" href="./pages/comments.html">Comentarios</a></li>
+                        <li><a class="nav-link" href="./pages/albums.html">Álbumes</a></li>
+                        <li><a class="nav-link" href="./pages/photos.html">Fotos</a></li>
+                        <li><a class="nav-link" href="./pages/todos.html">Tareas</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </header>
+
+        <main class="app-main">
+            <section class="page-header">
+                <div>
+                    <h1 class="page-title">Panel de recursos</h1>
+                    <p class="page-subtitle">
+                        Accede a cada módulo del proyecto conectado a los datos locales y servicios Fetch.
+                    </p>
+                </div>
+                <span class="badge badge--info">6 módulos</span>
+            </section>
+
+            <section class="grid-cards" aria-label="Módulos del proyecto">
+                <article class="card">
+                    <h2 class="card__title">Usuarios</h2>
+                    <p class="card__meta">Gestión y consulta de usuarios registrados.</p>
+                    <div class="card__footer">
+                        <span class="badge badge--info">users</span>
+                        <a class="btn btn--primary" href="./pages/users.html">Abrir</a>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <h2 class="card__title">Posts</h2>
+                    <p class="card__meta">Listado y administración de publicaciones.</p>
+                    <div class="card__footer">
+                        <span class="badge badge--info">posts</span>
+                        <a class="btn btn--primary" href="./pages/posts.html">Abrir</a>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <h2 class="card__title">Comentarios</h2>
+                    <p class="card__meta">Comentarios asociados a las publicaciones.</p>
+                    <div class="card__footer">
+                        <span class="badge badge--info">comments</span>
+                        <a class="btn btn--primary" href="./pages/comments.html">Abrir</a>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <h2 class="card__title">Álbumes</h2>
+                    <p class="card__meta">Colecciones organizadas por usuario.</p>
+                    <div class="card__footer">
+                        <span class="badge badge--info">albums</span>
+                        <a class="btn btn--primary" href="./pages/albums.html">Abrir</a>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <h2 class="card__title">Fotos</h2>
+                    <p class="card__meta">Galería visual vinculada a los álbumes.</p>
+                    <div class="card__footer">
+                        <span class="badge badge--info">photos</span>
+                        <a class="btn btn--primary" href="./pages/photos.html">Abrir</a>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <h2 class="card__title">Tareas</h2>
+                    <p class="card__meta">Seguimiento de pendientes y estados.</p>
+                    <div class="card__footer">
+                        <span class="badge badge--success">todos</span>
+                        <a class="btn btn--accent" href="./pages/todos.html">Abrir</a>
+                    </div>
+                </article>
+            </section>
+        </main>
+    </body>
+</html>
