@@ -6,20 +6,18 @@ import {
 } from "../services/post.service.js";
 
 const tbody = document.getElementById("tbody");
-const detailsModal = bootstrap.Modal.getOrCreateInstance(
-  document.getElementById("detailsModal"),
-);
-const editModal = bootstrap.Modal.getOrCreateInstance(
-  document.getElementById("editModal"),
-);
+const detailsModalEl = document.getElementById("detailsModal");
+const editModalEl = document.getElementById("editModal");
+const detailsModal = bootstrap.Modal.getOrCreateInstance(detailsModalEl);
+const editModal = bootstrap.Modal.getOrCreateInstance(editModalEl);
 const editForm = document.getElementById("editForm");
 
 export async function loadPosts() {
   const posts = await getAllPosts();
 
-  tbody.innerHTML = "";
-  posts.forEach((post) => {
-    tbody.innerHTML += `
+  tbody.innerHTML = posts
+    .map(
+      (post) => `
         <tr>
             <td>${post.userId}</td>
             <td>${post.id}</td>
@@ -33,8 +31,9 @@ export async function loadPosts() {
                 </div>
             </td>
         </tr>
-        `;
-  });
+      `,
+    )
+    .join("");
 }
 
 async function showDetails(id) {
@@ -42,18 +41,18 @@ async function showDetails(id) {
   if (!post) return;
 
   const set = (key, value) => {
-    const el = document.querySelector(`[data-field="${key}"]`);
+    const el = detailsModalEl.querySelector(`[data-field="${key}"]`);
     if (!el) {
-      console.warn(`[posts] No se encontró [data-field="${key}"]`);
+      console.warn(`[posts] No se encontró [data-field="${key}"] en #detailsModal`);
       return;
     }
     el.textContent = value ?? "";
   };
 
-  set("id", post.userId);
-  set("name", post.id);
-  set("username", post.title);
-  set("email", post.body);
+  set("userId", post.userId);
+  set("id", post.id);
+  set("title", post.title);
+  set("body", post.body);
 
   detailsModal.show();
 }
