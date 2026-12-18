@@ -42,7 +42,12 @@ async function showDetails(id) {
   if (!post) return;
 
   const set = (key, value) => {
-    document.querySelector(`[data-field="${key}"]`).textContent = value;
+    const el = document.querySelector(`[data-field="${key}"]`);
+    if (!el) {
+      console.warn(`[posts] No se encontró [data-field="${key}"]`);
+      return;
+    }
+    el.textContent = value ?? "";
   };
 
   set("id", post.userId);
