@@ -79,7 +79,6 @@ async function saveEdit(event) {
         userId: Number(f["userId"].value),
         title: f["title"].value.trim(),
         completed: f["completed"].checked,
-        thumbnailUrl: f["thumbnailUrl"].value.trim(),
     });
 
     if (updated) {
